@@ -1,0 +1,9 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: 5fr 2fr 50px;
+}
+
+.wrapper-close {
+  display: grid;
+  grid-template-columns: 1fr 50px;
+}
